@@ -1,4 +1,4 @@
-title: Example Color Site
+title: Example Callout Site
 module:
   imports:
     - path: github.com/faetools/module-callout
