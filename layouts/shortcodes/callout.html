@@ -1,19 +1,12 @@
 <figure class="callout{{ with .Get "color"}} {{ . }}{{ end }}">
+	{{ with .Get "icon" }}
 	<div>
-		<span class="icon">{{ .Get "icon" }}</span>
+		{{ if hasPrefix . "http" }}
+		<img class="icon" src="{{ . }}">
+		{{ else }}
+		<span class="icon">{{ . }}</span>
+		{{ end }}
 	</div>
-	<div>{{ .Inner }}</div>
+	{{ end }}
+	<div class="callout-text">{{ .Inner | markdownify }}</div>
 </figure>
-
-{{/*  <figure class="block-color-orange callout">
-	<div>
-		<img class="icon" src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/240/apple/325/melting-face_1fae0.png">
-	</div>
-	<div>Orange callout with a custom melting face.
-		<h3 id="38b82527-7b17-4655-a0dd-ee4a37b44af5" class="">A heading child.</h3>
-	</div>
-</figure>  */}}
-
-{{/*  <figure class="block-color-gray_background callout" style="white-space:pre-wrap;display:flex" id="0377f15d-c60f-4643-87b9-467e4814fe46"><div style="font-size:1.5em"><span class="icon">🔥</span></div><div style="width:100%">Callout with a fire emoji.</div></figure>  */}}
-
-{{/*  <figure class="block-color-orange callout" style="white-space:pre-wrap;display:flex" id="12a1a2cc-9ce7-414e-9fd3-db016419174c"><div style="font-size:1.5em"><img class="icon" src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/240/apple/325/melting-face_1fae0.png"></div><div style="width:100%">Orange callout with a custom melting face.<h3 id="38b82527-7b17-4655-a0dd-ee4a37b44af5" class="">A heading child.</h3></div></figure>  */}}

@@ -175,6 +175,8 @@
 				{{ $options = dict "config" "katex-postcss.config.js" }}
 			{{ end }}
 			{{ $bundle = $bundle | resources.PostCSS $options }}
+			<!-- If this  -->
+			{{ $bundle.Content }}
 		{{ end }}
 	{{ end }}
 

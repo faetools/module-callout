@@ -8,6 +8,7 @@
       "h1",
       "header",
       "html",
+      "img",
       "link",
       "meta",
       "p",
@@ -16,6 +17,7 @@
     ],
     "classes": [
       "callout",
+      "callout-text",
       "gray_background",
       "icon",
       "title",
