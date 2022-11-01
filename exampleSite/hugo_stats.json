@@ -3,16 +3,23 @@
     "tags": [
       "a",
       "article",
+      "div",
+      "figure",
       "h1",
       "header",
       "html",
       "link",
       "meta",
       "p",
+      "span",
       "title"
     ],
     "classes": [
-      "title"
+      "callout",
+      "gray_background",
+      "icon",
+      "title",
+      "yellow_background"
     ],
     "ids": null
   }
