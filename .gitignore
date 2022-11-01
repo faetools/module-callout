@@ -28,6 +28,7 @@ dist/
 *.DS_Store
 
 public/
+resources/
 exampleSite/public/
 exampleSite/resources/
 exampleSite/node_modules/
