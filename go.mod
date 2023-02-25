@@ -3,7 +3,7 @@ module github.com/faetools/module-callout
 go 1.19
 
 require (
-	github.com/faetools/module-color v0.0.0-20230105142917-e3977e5de44f // indirect
-	github.com/faetools/module-css-bundler v0.0.0-20230105004239-7f71c1221e57 // indirect
+	github.com/faetools/module-color v0.0.0-20230225105135-e19f8341aba8 // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20230225105024-c1c261c52033 // indirect
 	github.com/faetools/module-util v0.0.0-20230107162018-428fafde2ba2 // indirect
 )
