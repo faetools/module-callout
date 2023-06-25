@@ -1,5 +1,5 @@
-github.com/faetools/module-color v0.0.0-20230606175954-49641fca1d84 h1:2mjDhD00Qtp02DfDIchInzQcgD1/IK/zUuJdo/w3bnI=
-github.com/faetools/module-color v0.0.0-20230606175954-49641fca1d84/go.mod h1:O/W4Gi63ToTTYvZqhU9A4ahrR7Em4cWlQg8ADkXM02E=
+github.com/faetools/module-color v0.0.0-20230625035347-737044e3a881 h1:cPAlo162VKjY2BFJKDIbD0m3RKu2OKYeblbEnojoU8k=
+github.com/faetools/module-color v0.0.0-20230625035347-737044e3a881/go.mod h1:O/W4Gi63ToTTYvZqhU9A4ahrR7Em4cWlQg8ADkXM02E=
 github.com/faetools/module-css-bundler v0.0.0-20230606175857-db8e9ecb90ee h1:p1wSR9x9W74+gsDhM/fWfCHQOsduSk+Qj/sXZ9rHrKc=
 github.com/faetools/module-css-bundler v0.0.0-20230606175857-db8e9ecb90ee/go.mod h1:OHlXHDVSwAnDaIvg8L4EFzMBk6TC8tO7E0AJW7tHyEs=
 github.com/faetools/module-util v0.0.0-20230425121001-a3521404dd32 h1:9N0hEOQFdKXga5giKLl+I/7VDL8ury5fv3YcsSbaGwg=
