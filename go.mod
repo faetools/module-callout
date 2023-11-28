@@ -5,5 +5,5 @@ go 1.21.4
 require (
 	github.com/faetools/module-color v0.0.0-20231128153816-0751205d3c62 // indirect
 	github.com/faetools/module-css-bundler v0.0.0-20231128153613-4d2e1eef0ae6 // indirect
-	github.com/faetools/module-helpers v0.0.0-20231128162257-bf8d21f2a0ab // indirect
+	github.com/faetools/module-helpers v0.0.0-20231128162547-f8935d8a1b78 // indirect
 )
