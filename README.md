@@ -3,6 +3,31 @@
 
 [![Template Reference](https://img.shields.io/badge/reference-templates-blue)](docs/reference.md) ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
 
+<h3 align="center">Callouts for a Hugo page</h3>
+
+A Hugo module with a `callout` shortcode, and a partial of the same name for templates. A callout is a coloured box, like Notion's, that sets a remark apart from the text, with an emoji or an image beside it.
+
+## Usage
+
+Import the module in the site's configuration, and have the pages render the `head/css` partial of [module-css-bundler](https://github.com/faetools/module-css-bundler) in their head, as the [example site](exampleSite/layouts/_default/baseof.html) does:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-callout
+```
+
+Then put Markdown into a callout:
+
+```go-html-template
+{{< callout color=yellow_background icon=💡 >}}Making a callout is *easy*!{{< /callout >}}
+```
+
+- `icon` is an emoji or other text, or the address of an image, one that starts with `http`.
+- `color` is a class for the box. [module-color](https://github.com/faetools/module-color), which comes along, has `gray`, `brown`, `orange`, `yellow`, `teal`, `blue`, `purple`, `pink` and `red` for the text, and the same with `_background` for the box.
+
+Both are optional.
+
 ## Additional Information
 
 - [**Template Reference**](docs/reference.md): the partials, shortcodes and render hooks, as their contracts document them.
