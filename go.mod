@@ -1,6 +1,6 @@
 module github.com/faetools/module-callout
 
-go 1.23.2
+go 1.27
 
 require (
 	github.com/faetools/module-color v0.0.0-20270101051104-5f7ecc9e49d2 // indirect
